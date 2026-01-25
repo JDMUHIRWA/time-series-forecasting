@@ -26,5 +26,6 @@ To reproduce the results, ensure you have the following installed:
 
 ## Champion Model Performance
 - **Architecture**: Stacked Bidirectional LSTM (128/64 units)
-- **Internal RMSE**: [Your Best Internal Score]
-- **Kaggle Private Score**: [Your Best Kaggle Score
+- **Internal RMSE**: 58.76
+
+- **Kaggle Private Score**: 3481.2162 (Might be update)
